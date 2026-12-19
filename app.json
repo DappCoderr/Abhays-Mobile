@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "The Abhyas",
+    "slug": "the-abhyas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/TheAbhyaas-icon.png",
+    "scheme": "theabhyas",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./src/assets/abhyas-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFE9D3"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.theabhyas.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "The Abhyas needs photo access so you can upload a picture of your handwritten Mains answer for evaluation.",
+        "NSCameraUsageDescription": "The Abhyas needs camera access so you can photograph your handwritten Mains answer for evaluation."
+      }
+    },
+    "android": {
+      "package": "com.theabhyas.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/TheAbhyaas-icon.png",
+        "backgroundColor": "#FFE9D3"
+      },
+      "allowBackup": false,
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": ["expo-secure-store", "expo-image-picker"],
+    "extra": {
+      "apiBaseUrl": "https://dev-v2.theabhyas.com/backend-server/api/v1"
+    }
+  }
+}

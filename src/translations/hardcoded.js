@@ -1,0 +1,82 @@
+/**
+ * Static Hindi overrides ported from `fornt/src/translations/hardcoded.js`
+ * plus fixed mobile UI navigation/section strings for instant zero-latency rendering.
+ */
+export const hardcodedTranslations = {
+  // Brand name variations
+  'The Abhyas': 'द अभ्यास',
+  'the Abhyas': 'द अभ्यास',
+  TheAbhyas: 'द अभ्यास',
+  theAbhyas: 'द अभ्यास',
+  Abhyas: 'अभ्यास',
+  abhyas: 'अभ्यास',
+  'Abhyas AI': 'अभ्यास AI',
+  'ABHYAS PRO': 'अभ्यास PRO',
+
+  // Tabs & Navigation
+  Home: 'होम',
+  Prelims: 'प्रीलिम्स',
+  Mains: 'मेन्स',
+  News: 'करंट अफेयर्स',
+  'Current Affairs': 'करंट अफेयर्स',
+  Analytics: 'एनालिटिक्स',
+  Profile: 'प्रोफ़ाइल',
+
+  // Feature & Module Titles
+  'Study Planner': 'स्टडी प्लानर',
+  'Doubt Resolution': 'AI डाउट सॉल्व',
+  'Mains Evaluation': 'मेन्स इवैल्यूएशन',
+  'Mains Answer Evaluation': 'मेन्स उत्तर मूल्यांकन',
+  'Answer Evaluation': 'उत्तर मूल्यांकन',
+  'PYQ Practice': 'PYQ अभ्यास',
+  'Daily Practice Test': 'दैनिक अभ्यास टेस्ट',
+  'Create Your Own Test': 'अपना टेस्ट बनाएँ',
+  'Practice Tests': 'अभ्यास टेस्ट',
+  'Mains PYQs': 'मेन्स PYQ',
+  'Mains PYQ': 'मेन्स PYQ',
+  'My Progress': 'मेरी प्रगति',
+  'Error Notes': 'त्रुटि नोट्स',
+  'Past Trends': 'पिछले रुझान',
+  Practice: 'अभ्यास',
+  Planner: 'प्लानर',
+  Evaluate: 'मूल्यांकन',
+  PYQs: 'PYQ',
+  Leaderboard: 'लीडरबोर्ड',
+
+  // Dashboard & Onboarding
+  'Read · Write · Test · Improve': 'पढ़ें · लिखें · परखें · सुधारें',
+  'Tap anywhere to continue': 'जारी रखने के लिए कहीं भी टैप करें',
+  'Login or sign up': 'लॉगिन या साइन अप करें',
+  'Get OTP': 'OTP प्राप्त करें',
+  'Verify & continue': 'सत्यापित करें और आगे बढ़ें',
+  'Set up your prep': 'अपनी तैयारी सेट करें',
+  "Today's plan": 'आज की योजना',
+  'Study streak': 'अध्ययन स्ट्रीक',
+  "Today's target": 'आज का लक्ष्य',
+  'QUICK TOOLS': 'त्वरित टूल्स',
+  'CURRENT AFFAIRS': 'करंट अफेयर्स',
+  'DAILY QUOTAS': 'दैनिक सीमाएँ',
+  'Daily Goals': 'दैनिक लक्ष्य',
+
+  // Common UI Actions & Status
+  Cancel: 'रद्द करें',
+  Done: 'पूर्ण',
+  Save: 'सहेजें',
+  Saved: 'सहेजा गया',
+  'Attempt now': 'अभी शुरू करें',
+  'Start now': 'अभी शुरू करें',
+  'View report': 'रिपोर्ट देखें',
+  Reattempt: 'पुनः प्रयास करें',
+  'Submit test': 'टेस्ट सबमिट करें',
+  'Generate my plan': 'मेरा प्लान बनाएँ',
+  'Generate test': 'टेस्ट बनाएँ',
+  'Practice Now': 'अभी अभ्यास करें',
+  'How can I help you prepare?': 'मैं आपकी तैयारी में कैसे मदद कर सकता हूँ?',
+  'Strategy & planning': 'रणनीति और योजना',
+  'Learn a concept': 'अवधारणा समझें',
+  'Ask any doubt…': 'कोई भी संदेह पूछें…',
+  'Upgrade to PRO': 'PRO में अपग्रेड करें',
+  'Log out': 'लॉग आउट',
+  'Coming Soon': 'जल्द आ रहा है',
+  'COMING SOON': 'जल्द आ रहा है',
+};
